@@ -1,0 +1,21 @@
+id,niche,jenis_produk,kata_kunci,masalah_yang_diselesaikan,cek_khusus,nama_produk,toko,tipe_toko,harga,rating,jumlah_ulasan,komisi_persen,komisi_xtra,link_affiliate,tanggal_cek,status
+P01,harian,Celana kulot,celana kulot wanita highwaist,Bawahan serbaguna,Menerawang dan size chart,,,,,,,,,,,belum dicek
+P02,harian,Celana jeans wide leg,jeans wide leg wanita,Mau siluet longgar,Panjang dan pinggang,,,,,,,,,,,belum dicek
+P03,harian,Rok plisket atau A-line,rok panjang wanita,Bawahan manis dan nyaman,Furing dan karet pinggang,,,,,,,,,,,belum dicek
+P04,harian,Kemeja oversized,kemeja oversize wanita,Atasan serbaguna,Menerawang di ulasan,,,,,,,,,,,belum dicek
+P05,harian,Cardigan rajut,cardigan rajut wanita,Ruangan ber-AC,Gatal atau berbulu,,,,,,,,,,,belum dicek
+P06,harian,Kaos basic,kaos polos wanita,Atasan dasar,Ketebalan bahan,,,,,,,,,,,belum dicek
+P07,acara,Gamis atau dress polos,dress polos wanita,Kondangan tanpa ribet,Lingkar dada dan panjang,,,,,,,,,,,belum dicek
+P08,acara,Outer brokat atau kimono,outer kondangan wanita,Mengubah suasana baju polos,Jahitan dan brokat gatal,,,,,,,,,,,belum dicek
+P09,acara,Tas pesta kecil,clutch bag wanita,Pelengkap acara,Ukuran muat ponsel,,,,,,,,,,,belum dicek
+P10,hijab,Pashmina polos,pashmina polos,Hijab harian,Bahan dan warna asli,,,,,,,,,,,belum dicek
+P11,makeup,Blush,blush on BPOM,Wajah tampak segar,Notifikasi BPOM dan toko resmi,,,,,,,,,,,belum dicek
+P12,makeup,Lip tint,lip tint BPOM,Warna bibir praktis,Notifikasi BPOM dan toko resmi,,,,,,,,,,,belum dicek
+P13,makeup,Bedak tabur atau padat,bedak wanita BPOM,Merapikan base,Notifikasi BPOM dan pilihan shade,,,,,,,,,,,belum dicek
+P14,makeup,Cushion,cushion BPOM,Base praktis,Notifikasi BPOM dan shade,,,,,,,,,,,belum dicek
+P15,makeup,Pensil alis,pensil alis BPOM,Alis rapi,Notifikasi BPOM dan mudah patah,,,,,,,,,,,belum dicek
+P16,makeup,Pembersih makeup,makeup remover BPOM,Membersihkan sebelum tidur,Notifikasi BPOM dan segel,,,,,,,,,,,belum dicek
+P17,makeup,Set kuas dan spons,brush makeup set,Aplikasi lebih rapi,Bulu rontok di ulasan,,,,,,,,,,,belum dicek
+P18,harian,Tas selempang,sling bag wanita,Barang harian,Tali dan ritsleting,,,,,,,,,,,belum dicek
+P19,harian,Flat shoes,flat shoes wanita,Alas kaki rapi dan nyaman,Ukuran dan lecet,,,,,,,,,,,belum dicek
+P20,harian,Manset atau inner,inner wanita menyerap keringat,Atasan menerawang atau berlengan pendek,Bahan panas atau melar,,,,,,,,,,,belum dicek
