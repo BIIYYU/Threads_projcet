@@ -1,0 +1,26 @@
+id,niche,jenis_produk,kata_kunci,masalah_yang_diselesaikan,cek_khusus,nama_produk,toko,tipe_toko,harga,rating,jumlah_ulasan,komisi_persen,komisi_xtra,link_affiliate,tanggal_cek,status
+B01,basic,Kaos polos,kaos polos pria cotton combed,Butuh atasan yang gampang dipadukan,Ketebalan bahan dan size chart,,,,,,,,,,,belum dicek
+B02,basic,Kaos oversized polos,kaos oversize pria polos,Mau potongan longgar yang rapi,Lebar dada dan kerah,,,,,,,,,,,belum dicek
+B03,basic,Kaos polo,polo shirt pria polos,Santai tapi berkerah,Kerah melengkung di ulasan,,,,,,,,,,,belum dicek
+B04,basic,Kaos kaki polos,kaos kaki pria polos isi beberapa,Kaos kaki cepat longgar,Karet dan jumlah isi,,,,,,,,,,,belum dicek
+B05,basic,Overshirt,overshirt pria polos,Outfit terasa terlalu polos,Panas dan size chart,,,,,,,,,,,belum dicek
+B06,basic,Hoodie atau crewneck,crewneck pria polos,Ruangan ber-AC dan hujan,Bahan gerah atau berbulu,,,,,,,,,,,belum dicek
+B07,basic,Celana wide leg,celana wide leg pria,Mau siluet longgar,Panjang dan lingkar pinggang,,,,,,,,,,,belum dicek
+B08,kampus-kerja,Jeans straight,celana jeans straight pria,Jeans serbaguna,Luntur dan ukuran,,,,,,,,,,,belum dicek
+B09,kampus-kerja,Celana chino,celana chino pria,Satu celana untuk banyak acara,Jahitan dan ukuran,,,,,,,,,,,belum dicek
+B10,kampus-kerja,Kemeja oxford lengan panjang,kemeja oxford pria,Rapi untuk kerja,Menerawang dan ukuran,,,,,,,,,,,belum dicek
+B11,kampus-kerja,Kemeja lengan pendek polos,kemeja pendek pria polos,Rapi tapi tidak gerah,Potongan dan bahan,,,,,,,,,,,belum dicek
+B12,kampus-kerja,Tas selempang atau ransel,tas selempang pria,Barang bawaan tidak muat di saku,Dimensi dan ritsleting,,,,,,,,,,,belum dicek
+B13,kampus-kerja,Sepatu sneakers polos,sneakers pria polos,Sepatu yang cocok banyak outfit,Ukuran dan lem sol,,,,,,,,,,,belum dicek
+B14,acara,Kemeja batik slim atau regular,kemeja batik pria,Kondangan,Motif printing atau cap sesuai deskripsi,,,,,,,,,,,belum dicek
+B15,acara,Celana bahan,celana formal pria,Interview dan acara resmi,Ukuran dan bahan mengilap,,,,,,,,,,,belum dicek
+B16,acara,Kemeja putih formal,kemeja putih pria,Interview,Menerawang di ulasan,,,,,,,,,,,belum dicek
+B17,acara,Sepatu loafers,loafers pria,Acara semi formal,Lecet dan ukuran,,,,,,,,,,,belum dicek
+B18,acara,Ikat pinggang polos,ikat pinggang pria,Celana longgar dan tampilan rapi,Bahan sesuai deskripsi,,,,,,,,,,,belum dicek
+B19,acara,Blazer kasual,blazer pria casual,Naik level untuk acara,Lebar bahu,,,,,,,,,,,belum dicek
+B20,acara,Jam tangan sederhana,jam tangan pria simple,Pelengkap outfit,Keaslian merek dan garansi,,,,,,,,,,,belum dicek
+B21,lebaran,Baju koko polos,baju koko pria polos,Outfit Lebaran yang bisa dipakai lagi,Menerawang dan size chart,,,,,,,,,,,belum dicek
+B22,lebaran,Kurta pria,kurta pria polos,Pilihan Lebaran yang lebih santai,Panjang dan lebar dada,,,,,,,,,,,belum dicek
+B23,lebaran,Celana sirwal atau bahan,celana sirwal pria,Bawahan nyaman untuk salat dan silaturahmi,Pinggang dan panjang,,,,,,,,,,,belum dicek
+B24,lebaran,Sarung,sarung pria dewasa,Salat Id,Ukuran dan luntur di ulasan,,,,,,,,,,,belum dicek
+B25,lebaran,Sandal pria formal santai,sandal pria kulit,Alas kaki silaturahmi,Ukuran dan bahan sesuai deskripsi,,,,,,,,,,,belum dicek
