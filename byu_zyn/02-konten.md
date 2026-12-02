@@ -21,10 +21,12 @@ Status semua post: **DRAF, menunggu persetujuan**.
 
 **Arah Man to Man:** pelajaran hidup, terutama "apa yang jangan dilakukan" (emosi, duit, pertemanan, kerja, putus). Nasihat ditulis sebagai ajakan ngobrol, bukan klaim pengalaman pribadi, tidak menghakimi, dan tidak memberi saran medis.
 
+**Bahasa:** campur Indonesia dan Inggris ala obrolan anak Jakarta, secukupnya (istilah seperti real talk, worth it, size chart, review, mix and match). Tetap mudah dipahami, tidak sampai satu kalimat penuh bahasa Inggris, dan disclosure harus jelas terbaca.
+
 **Pilar:** Man to Man (±50%), Tips Fit (±35%), Racun Fit atau rekomendasi afiliasi (±15%).
 
 **Disclosure:**
-> Link afiliasi: kalau beli lewat sini, gue dapet komisi.
+> Affiliate link: kalau lo beli lewat sini, gue dapet komisi.
 
 ## Kalender
 
@@ -47,135 +49,135 @@ Kalau produk belum lolos, slot 🔗 diganti post Man to Man.
 ### #1 · Man to Man
 Man to man 🤝
 
-Jangan balas chat pas lagi emosi.
+Real talk: jangan balas chat pas lagi emosi.
 
-Ketik boleh, kirim jangan dulu. Tidur, besok baca lagi. Biasanya lo bakal bersyukur belum mencet kirim.
+Boleh ngetik, jangan di-send dulu. Tidur, besok baca lagi. Biasanya lo bakal bersyukur nggak jadi pencet send.
 
-Chat apa yang paling pengen lo tarik lagi? 👇
+Chat apa yang paling pengen lo unsend? 👇
 
 ### #2 · Tips Fit
-Bingung mau pake apa? Rumus paling aman:
+Bingung mau pake apa? Safe formula-nya:
 
-👕 atasan polos
+👕 plain top
 👖 bawahan warna netral
-👟 sepatu bersih
+👟 sepatu yang bersih
 
-Nggak bakal bikin lo paling heboh, tapi susah salahnya.
+Nggak bakal bikin lo paling standout, tapi susah banget salahnya.
 
 ### #3 · Man to Man
 Man to man: jangan pinjemin duit yang lo sendiri nggak siap kehilangan 💸
 
-Mau bantu, bantu. Tapi sepakati jumlah dan kapan balik, biar pertemanan nggak ikut jadi korban.
+Mau bantu, ya bantu. Tapi deal dulu jumlahnya dan kapan balik, biar pertemanan nggak ikut jadi korban.
 
-Lo punya aturan sendiri soal ini?
+Lo punya rules sendiri soal ini?
 
 ### #4 · Man to Man
-Man to man: jangan gengsi bilang "gue lagi nggak ada duit" 🙅
+Man to man: jangan gengsi bilang "gue lagi nggak ada budget" 🙅
 
-Ikut nongkrong terus demi dianggap asik, tanggal 20 udah makan seadanya.
+Ikut nongkrong terus biar dianggap asik, tanggal 20 udah makan seadanya.
 
-Temen yang beneran temen bakal ngerti. Setuju?
+Temen yang real bakal ngerti. Setuju?
 
 ### #5 · Tips Fit
 Sebelum checkout baju online 📏
 
-1️⃣ Ambil kaos yang paling pas di badan lo
+1️⃣ Ambil kaos yang paling fit di badan lo
 2️⃣ Ukur lebar dada dan panjangnya
-3️⃣ Bandingin sama size chart toko
+3️⃣ Cocokin sama size chart toko
 
-Huruf L tiap toko bisa beda. Angka lebih bisa dipercaya.
+Size L tiap brand bisa beda. Angka (cm) jauh lebih reliable.
 
 ### #6 · Man to Man
-Man to man: kalau temen lagi cerita masalahnya, jangan buru-buru adu nasib.
+Man to man: pas temen lagi cerita masalahnya, jangan buru-buru adu nasib.
 
 ❌ "Ah, gue lebih parah"
 ✅ "Terus lo gimana sekarang?"
 
-Kadang dia cuma butuh didengerin 🤝
+Kadang dia cuma butuh didengerin. Be there 🤝
 
 ### #7 · Man to Man
 Man to man: jangan janji "nanti gue kabarin" kalau lo tau nggak bakal ngabarin 📱
 
-Bilang aja nggak bisa. Nolak jujur lebih enak daripada digantung.
+Bilang aja nggak bisa. Nolak jujur lebih respect daripada digantung.
 
-Lo tim langsung jawab atau tim "liat nanti"? 👀
+Lo tim langsung jawab atau tim "see you when I see you"? 👀
 
 ### #8 · Tips Fit
 Man to man, buat interview kerja pertama 💼
 
 👔 kemeja polos, disetrika
-👖 celana bahan gelap
+👖 celana bahan warna gelap
 👞 sepatu tertutup dan bersih
 
-Cek juga budaya kantornya. Kalau santai, smart casual bisa masuk. Kalau ragu, pilih yang lebih rapi.
+Cek juga dress code kantornya. Kalau santai, smart casual masih aman. Kalau ragu, better overdressed dikit daripada sebaliknya.
 
 ### #9 · Racun Fit · B01 (TAHAN sampai produk lolos)
-Punya satu kaos polos yang potongannya pas itu ngebantu banget: bisa sendirian, bisa jadi dalaman overshirt 👕
+Satu plain tee yang cutting-nya pas itu clutch banget: bisa dipake sendirian, bisa juga jadi inner overshirt 👕
 
-Sebelum beli, cek size chart dan ulasan soal bahan, terutama tebal tipisnya.
+Sebelum beli, cek size chart dan review soal bahan, terutama tebal tipisnya.
 
-Link afiliasi: kalau beli lewat sini, gue dapet komisi.
+Affiliate link: kalau lo beli lewat sini, gue dapet komisi.
 [LINK_B01]
 
 ### #10 · Man to Man
-Man to man: di tempat kerja baru, jangan sok ngerti kalau belum ngerti 💼
+Man to man: di kantor baru, jangan sok ngerti kalau belum ngerti 💼
 
-Nanya, catat, ulangin pakai bahasa lo.
+Tanya, catat, ulangin pakai kata-kata lo sendiri.
 
-Keliatan baru itu wajar. Salah karena gengsi nanya, itu yang repot.
+Keliatan newbie itu wajar. Yang bahaya itu salah gara-gara gengsi nanya.
 
-Pesan lo buat anak baru apa? 👇
+Advice lo buat anak baru apa? 👇
 
 ### #11 · Tips Fit
-Celana wide leg biar nggak kelihatan tenggelam 👖
+Wide leg pants biar nggak kelihatan tenggelam 👖
 
-➡️ Atasan jangan sama-sama kegedean, atau masukin bagian depannya
-➡️ Perhatiin panjang celana, jangan numpuk parah di sepatu
+➡️ Atasan jangan sama-sama oversized, atau masukin bagian depannya (half tuck)
+➡️ Perhatiin panjang celana, jangan numpuk berlebihan di sepatu
 
-Patokan, bukan hukum. Yang penting lo nyaman.
+Ini guideline, bukan hukum. Yang penting lo nyaman.
 
 ### #12 · Man to Man
-Gajian atau kiriman masuk, jangan langsung ngerasa kaya 💸
+Gajian atau kiriman masuk, jangan langsung ngerasa sultan 💸
 
-Man to man, pisahin dulu buat makan, transport, dan tagihan. Sisanya baru buat seneng-seneng.
+Man to man, pisahin dulu buat makan, transport, dan tagihan. Sisanya baru buat have fun.
 
 Pos mana yang paling sering bikin bocor?
 
 ### #13 · Man to Man
 Man to man: abis putus, jangan jadiin story tempat perang 📵
 
-Nyindir mungkin lega 5 menit, jejaknya bisa lama.
+Nyindir mungkin lega 5 menit, tapi jejaknya bisa lama.
 
-Cerita ke temen yang lo percaya, sibukin diri, kasih waktu.
+Cerita ke temen yang lo percaya, sibukin diri, kasih waktu buat healing.
 
-Apa yang bantu lo waktu itu?
+Apa yang paling ngebantu lo waktu itu?
 
 ### #14 · Tips Fit
-Kaos sablon biar nggak cepat rusak 🧺
+Biar kaos sablon nggak cepat rusak 🧺
 
-1️⃣ Balik sebelum dicuci
+1️⃣ Balik dulu sebelum dicuci
 2️⃣ Jangan sikat bagian sablon keras-keras
-3️⃣ Jemur nggak kelamaan di bawah matahari terik
+3️⃣ Jemur nggak kelamaan di matahari terik
 4️⃣ Jangan setrika langsung di sablonnya
 
-Cek juga label perawatannya.
+Cek juga care label-nya.
 
 ### #15 · Racun Fit · B05 (TAHAN sampai produk lolos)
-Overshirt itu jalan pintas buat kaos polos yang kerasa "kurang" 🧥
+Overshirt itu shortcut buat kaos polos yang kerasa "kurang" 🧥
 
-Pilih warna netral biar gampang dipaduin. Cek size chart, karena modelnya dipake sebagai luaran, dan baca ulasan soal gerah atau nggaknya.
+Pilih warna netral biar gampang di-mix and match. Cek size chart karena dipake sebagai luaran, dan baca review soal gerah atau nggaknya.
 
-Link afiliasi: kalau beli lewat sini, gue dapet komisi.
+Affiliate link: kalau lo beli lewat sini, gue dapet komisi.
 [LINK_B05]
 
 ### #16 · Man to Man
 Man to man: jangan ukur hidup lo dari highlight orang lain 📱
 
-Yang diposting biasanya menangnya. Capek, gagal, dan cicilannya jarang ikut tampil.
+Yang diposting biasanya cuma winning-nya. Capek, gagal, dan cicilannya jarang ikut tampil.
 
 Bandingin sama diri lo bulan lalu aja.
 
-Satu hal yang udah maju dari lo apa? 👇
+Satu hal yang udah improve dari lo apa? 👇
 
 ### #17 · Tips Fit
 Sepatu kehujanan? 🌧️👟
@@ -189,17 +191,17 @@ Man to man: jangan ngutang buat keliatan mampu 🚫
 
 HP, sepatu, atau nongkrong yang dibayar "nanti" tetep harus dibayar, kadang plus bunga.
 
-Sebelum checkout cicilan, tanya: gue butuh, atau pengen diliat?
+Sebelum checkout cicilan, tanya: gue butuh, atau cuma pengen keliatan keren?
 
 ### #19 · Man to Man
-Senin lagi. Man to man, jangan nunggu semangat baru mulai ⏰
+Senin lagi. Man to man, jangan nunggu mood bagus baru mulai ⏰
 
-Pilih satu hal kecil: beresin kasur, kirim satu lamaran, jalan 10 menit.
+Pilih satu hal kecil: beresin kasur, kirim satu lamaran, jalan kaki 10 menit.
 
 Hari ini lo mau mulai yang mana? 👇
 
 ### #20 · Tips Fit
-Warna yang gampang dipaduin buat mulai 🎨
+Warna yang gampang di-mix and match buat mulai 🎨
 
 ⚫ hitam
 ⚪ putih
@@ -207,14 +209,14 @@ Warna yang gampang dipaduin buat mulai 🎨
 🟤 cokelat atau krem
 🟢 olive
 
-Pegang 2–3 dulu, mix & match jadi jauh lebih gampang.
+Pegang 2–3 dulu, styling jadi jauh lebih gampang.
 
 ### #21 · Racun Fit · B09 (TAHAN sampai produk lolos)
-Buat yang butuh satu celana buat ngampus, kerja santai, sampai kondangan kasual: chino warna netral layak dilirik 👖
+Butuh satu celana buat ngampus, kerja santai, sampai kondangan kasual? Chino warna netral worth dilirik 👖
 
-Cek lingkar pinggang dan panjang di size chart, jangan cuma nomornya. Baca ulasan soal bahan dan jahitan.
+Cek lingkar pinggang dan panjang di size chart, jangan cuma lihat nomornya. Baca review soal bahan dan jahitan.
 
-Link afiliasi: kalau beli lewat sini, gue dapet komisi.
+Affiliate link: kalau lo beli lewat sini, gue dapet komisi.
 [LINK_B09]
 
 Komposisi: 11 Man to Man (52%), 7 Tips Fit (33%), 3 Racun Fit (14%).
@@ -226,7 +228,7 @@ Idul Fitri diperkirakan 9 atau 10 Maret 2027, awal Ramadan sekitar 8 Februari ([
 Warna masih **prediksi** dan sumbernya belum sepakat: nada hangat, navy, dan krem ([SJA Textile](https://sjatextile.com/trend-warna-baju-lebaran-brand-fashion/)); olive dan burgundy ([Kompas](https://cahaya.kompas.com/aktual/26J15114408390/5-tren-kombinasi-warna-baju-lebaran-2027-olive-hingga-matcha)). Cek ulang tren di Januari.
 
 ### #L1 · Tips Fit
-Outfit Lebaran cowok, 3 pilihan aman 🌙
+Outfit Lebaran cowok, 3 pilihan safe 🌙
 
 1️⃣ Koko polos navy + celana bahan hitam
 2️⃣ Koko krem + celana cokelat tua
@@ -235,10 +237,10 @@ Outfit Lebaran cowok, 3 pilihan aman 🌙
 Lo tim nomor berapa? 👇
 
 ### #L2 · Tips Fit
-Bingung koko atau kurta? 🤔
+Bingung pilih koko atau kurta? 🤔
 
 Koko: umumnya lebih pendek, simpel, gampang dipake lagi
-Kurta: umumnya lebih panjang, kesannya lebih santai dan jatuh
+Kurta: umumnya lebih panjang, vibe-nya lebih santai dan jatuh
 
 Cek panjangnya di size chart, apalagi kalau badan lo nggak terlalu tinggi 📏
 
@@ -247,17 +249,17 @@ Disuruh seragaman sama keluarga? 👨‍👩‍👦
 
 Nggak harus kembar total. Ambil satu warna dari baju keluarga, pake di koko lo. Celananya netral aja.
 
-Kompak dapet, masih bisa dipake abis Lebaran 😉
+Tetep kompak, dan masih bisa dipake abis Lebaran 😉
 
 ### #L4 · Man to Man
 Man to man: jangan beli baju Lebaran mepet-mepet 📦
 
-Ukuran bisa salah, kurir lagi padat, nuker pun nggak keburu.
+Ukuran bisa salah, kurir lagi padat, mau tukar pun nggak keburu.
 
-Lo biasanya beli kapan? Jujur 😅
+Lo biasanya checkout kapan? Jujur aja 😅
 
 ### #L5 · Man to Man
-Man to man: pas kumpul keluarga, jangan lempar pertanyaan yang lo sendiri males dijawab 🙃
+Man to man: pas kumpul keluarga, jangan lempar pertanyaan yang lo sendiri males jawab 🙃
 
 "Kapan nikah?" "Gaji berapa?"
 
@@ -266,9 +268,9 @@ Ganti jadi "lagi sibuk apa sekarang?"
 Pertanyaan apa yang paling bikin lo pengen kabur ke dapur? 👇
 
 ### #L6 · Racun Fit · B21 (TAHAN sampai produk lolos)
-Cari koko yang bisa dipake lagi abis Lebaran? Pilih polos atau detail minim, warna netral 🌙
+Cari koko yang bisa dipake lagi abis Lebaran? Pilih yang polos atau detail minimal, warna netral 🌙
 
-Cek lebar dada dan panjang di size chart, plus ulasan soal bahan gerah atau menerawang.
+Cek lebar dada dan panjang di size chart, plus review soal bahan yang gerah atau menerawang.
 
-Link afiliasi: kalau beli lewat sini, gue dapet komisi.
+Affiliate link: kalau lo beli lewat sini, gue dapet komisi.
 [LINK_B21]
